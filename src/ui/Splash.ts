@@ -16,7 +16,7 @@ export function showSplash(container: HTMLElement, onContinue?: () => void): voi
 
   const img = document.createElement('img');
   img.src = `${import.meta.env.BASE_URL}splash.png`;
-  img.alt = 'GTA 7 — Guns, Traffic & Anarchy';
+  img.alt = 'Grand Town Archon — Friki Chiki';
   // Fit centered, preserve aspect ratio; black fills the leftover space.
   img.style.cssText = 'max-width:100%;max-height:100%;width:auto;height:auto;display:block;transition:opacity .4s ease;';
   overlay.appendChild(img);
