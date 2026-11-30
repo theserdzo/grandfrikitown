@@ -281,7 +281,7 @@ export class Menu {
 
   private applyVariant(): void {
     const title = this.variant === 'title';
-    this.header.textContent = title ? 'Grand Town Archon — Friki Chiki' : 'PAUSED';
+    this.header.textContent = title ? 'Grand Town Archon — Friki Shii' : 'PAUSED';
     this.header.style.fontSize = title ? '18px' : '22px';
     this.header.style.letterSpacing = title ? '1px' : '4px';
     this.titleActions.style.display = title ? 'flex' : 'none';
