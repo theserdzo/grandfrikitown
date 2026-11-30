@@ -70,7 +70,7 @@ export interface City {
 }
 
 export const DEFAULT_CITY: CityConfig = {
-  seed: 1971,
+  seed: 1994,
   grid: 8,
   blockSize: 42,
   roadWidth: 16,
